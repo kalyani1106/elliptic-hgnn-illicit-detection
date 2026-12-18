@@ -1,0 +1,46 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+
+# Virtual environments
+hgnn_env/
+venv/
+.env
+.env.*
+
+# Dataset and processed data
+data/raw/
+data/processed/
+data/**/*.csv
+data/**/*.pt
+data/**/*.npy
+data/**/*.sqlite
+
+# Graph caches
+**/step_graphs_cache/
+**/causal_dataset/
+
+# Model checkpoints and weights
+models/
+*.pt
+*.pth
+*.ckpt
+
+# Training outputs
+results/
+*.log
+*.tmp
+*.npz
+**/resume_state.pt
+
+# Agent-specific files
+.github/modernize/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# System files
+.DS_Store
+Thumbs.db

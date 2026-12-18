@@ -1,0 +1,12 @@
+# Existing project environment packages used by the prototype
+# Do not reinstall if running inside hgnn_env
+streamlit==1.68.0
+plotly==7.2.0
+torch==2.15.0+cpu
+torch-geometric==2.8.1
+pandas
+numpy
+matplotlib
+scikit-learn
+psutil
+joblib
